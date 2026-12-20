@@ -1,0 +1,65 @@
+/* Secure SMS - shared styles (no inline CSS anywhere, so the CSP can stay strict) */
+body { font-family: Arial, sans-serif; background: #f0f0f0; margin: 0; }
+
+.navbar { background: #1a1a2e; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+.navbar a { color: white; text-decoration: none; margin-left: 15px; }
+.nav-right { display: flex; align-items: center; gap: 4px; }
+.inline-form { display: inline; margin: 0; }
+.btn-link { background: none; border: none; color: white; cursor: pointer; font: inherit; margin-left: 15px; padding: 0; }
+.btn-link:hover { text-decoration: underline; }
+.role-badge { background: #e8f4fd; color: #1a1a2e; padding: 3px 10px; border-radius: 10px; font-size: 12px; margin-left: 6px; }
+
+.content { padding: 30px; }
+.form-box { background: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.form-box input, .form-box select { padding: 8px; margin: 5px; border: 1px solid #ccc; border-radius: 5px; width: 220px; }
+button, .btn { padding: 9px 20px; background: #1a1a2e; color: white; border: none; border-radius: 5px; cursor: pointer; }
+
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+th { background: #1a1a2e; color: white; padding: 12px; text-align: left; }
+td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+tr:hover { background: #f9f9f9; }
+
+.alert { padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; font-weight: bold; }
+.alert-success { background: #e6f4ea; color: #1e6b34; }
+.alert-error { background: #fdecea; color: #b3261e; }
+.alert-warn { background: #fff3cd; color: #664d03; font-weight: normal; }
+.alert-info { background: #e8f4fd; color: #1a1a2e; }
+
+.card { background: white; padding: 20px; border-radius: 10px; display: inline-block; margin: 10px; width: 150px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-decoration: none; color: black; }
+.card:hover { background: #f0f0f0; }
+
+.filters { margin-bottom: 15px; }
+.filters select { padding: 8px; border-radius: 5px; border: 1px solid #ccc; }
+.pager { margin-top: 15px; }
+.pager a { margin-right: 12px; color: #1a1a2e; }
+.muted { color: #666; font-size: 13px; }
+
+/* Login page */
+body.login-page { background: #1a1a2e; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-page .content { padding: 0; }
+.login-box { background: white; padding: 40px; border-radius: 10px; width: 300px; }
+.login-box h2 { text-align: center; color: #1a1a2e; }
+.login-box input { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+.login-box button { width: 100%; padding: 10px; }
+.login-box .alert { font-size: 14px; text-align: center; }
+
+/* Attendance status labels */
+.status { padding: 3px 10px; border-radius: 10px; font-size: 12px; font-weight: bold; }
+.status-present { background: #e6f4ea; color: #1e6b34; }
+.status-absent  { background: #fdecea; color: #b3261e; }
+.status-late    { background: #fff3cd; color: #664d03; }
+.status-excused { background: #e8f4fd; color: #1a1a2e; }
+td input[type="radio"] { width: auto; margin: 0; }
+.filters input[type="date"] { padding: 7px; border-radius: 5px; border: 1px solid #ccc; margin: 0 6px; }
+
+/* Exam results */
+.marks-input { width: 90px; padding: 7px; border: 1px solid #ccc; border-radius: 5px; }
+.status-grade-pass { background: #e6f4ea; color: #1e6b34; }
+.status-grade-f    { background: #fdecea; color: #b3261e; }
+
+/* Forms and buttons added in step 4 */
+.form-box textarea { padding: 8px; margin: 5px; border: 1px solid #ccc; border-radius: 5px; width: 90%; max-width: 520px; font-family: inherit; }
+.form-box input[readonly] { background: #f3f3f3; color: #666; }
+.btn-danger { background: #b3261e; }
+a.btn { display: inline-block; text-decoration: none; }
+.form-box h3 { margin-top: 0; }
