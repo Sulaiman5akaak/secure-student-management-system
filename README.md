@@ -9,10 +9,5 @@
 Test accounts: your existing `admin` user keeps working. To test the Student role, create a user with role `student`
 and set `students.user_id` of one student row to that user's id.
 
-## Test users (one run)
-Run `database/seed_users.sql` in phpMyAdmin (database `secure_sms`, SQL tab).
-It creates 3 lecturers, 8 students with linked records, 3 subjects, and the enrollments.
-It can be run more than once without creating duplicates. The passwords are in `credentials.txt` (sent separately, not in this zip).
-
 ## Step 4 files
 Run `database/step3_exam_reports.sql` and `database/step4_profiles.sql` (SQL tab), then copy the new PHP files over `secure_sms`.
